@@ -39,7 +39,7 @@ chains can be re-verified from first principles.
 - The pre-registration primitive distills seven receipted hand-rolls with
   named honesty laws and a fail-closed scorer.
 - Honest maturity limits: repo-level CI is probe-only (no declared runnable
-  command — receipted decision); the README's Status section is stale;
+  command — receipted decision); `test.yml` runs the offline tool tests;
   discovery-layer runs (engine/, moth-seal live) require metered credentials
   and are receipted rather than reproducible offline by design.
 

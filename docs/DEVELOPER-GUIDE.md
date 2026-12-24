@@ -180,8 +180,5 @@ tripwire applies to lode itself).
 - **PLANNING.md is append-only history** — add `## Round N` blocks; never
   delete or reorder prior rounds (the wave-45 worklog-clobber incident is the
   standing cautionary tale).
-- **README Status staleness** — the README's "Waiting on seed files" section
-  predates the seeds' arrival; if you touch the README, fix or annotate it
-  rather than propagating the stale claim.
 - **qthe-verify is a repo-in-repo** with its own `package.json` and README;
   don't fold it into the root toolbox patterns.
