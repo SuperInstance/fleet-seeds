@@ -61,7 +61,7 @@
 
 ## Pre-existing docs (before wave-69)
 
-- `README.md` — the one idea, protocol, mental model, stale Status section,
+- `README.md` — the one idea, protocol, mental model, status,
   cross-pollination block (generated).
 - `FLEET.md` / `graph.mmd` — the quilt fold map (generated; do not hand-edit).
 - `PLANNING.md` — the fleet's append-only long-arc plan (357 lines).

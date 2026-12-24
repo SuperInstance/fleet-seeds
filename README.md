@@ -2,6 +2,20 @@
 
 > Every seed file becomes a repo. Every repo becomes a receipted experiment.
 
+**What runs:** `seedbox.mjs`, and a set of stand-alone verification tools under
+[tools/](tools/). Node 18 or later, nothing to install. **What the seedbox does
+not do:** the `smoke.mjs` it writes checks that the new repo is wired up, not
+that the seed's question is answered. **What is essay and log:** the plan,
+letters and playtests in the other folders.
+
+```bash
+git clone https://github.com/SuperInstance/fleet-seeds.git
+cd fleet-seeds
+node seedbox.mjs --selftest
+node --test tools/*.test.mjs test/*.test.mjs
+node tools/verify-fleet.mjs --offline
+```
+
 ## The one idea
 
 A question is cheapest to answer well at the exact moment it is asked — and
@@ -63,10 +77,10 @@ versioned as the charter of record.
 
 ## Status
 
-- Waiting on seed files. The upload that carried them did not land
-  (upload/ empty, nothing on disk, nothing in the account's recent repos).
 - The box is built and tested (`node seedbox.mjs --selftest`).
-- When the seeds arrive: spawn one repo per seed, one lane per repo.
+- The seeds have arrived since the first version of this page: they are in
+  [seeds/](seeds/), alongside the sealed experiment records that share the
+  folder.
 
 ## quilt-links.mjs lives here
 

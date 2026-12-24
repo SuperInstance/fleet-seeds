@@ -63,8 +63,7 @@ node tools/moth-seal.mjs --help        # usage works offline; a real seal does n
 ## Reading order (paths, not vibes)
 
 1. `README.md` — the one idea (seed → repo → receipted experiment), the
-   protocol, and the quilt cross-pollination block. Note its "Status" section
-   is stale (written before the seeds arrived; `seeds/` is now full).
+   protocol, and the quilt cross-pollination block.
 2. `seedbox.mjs` — 108 lines; the entire intake mechanism. Read `CHARTER`:
    the lane doctrine every spawned repo inherits.
 3. `PLANNING.md` — the long arc: mission, instruments inventory, objectives
@@ -102,9 +101,6 @@ node tools/moth-seal.mjs --help        # usage works offline; a real seal does n
 - **zeroclaw citation tokens are channel-typed.** Bare 64-hex is REFUSED
   (three hash families share that surface); use `git:`/`tip:`/`seal:`/`fp:`/
   `row:` forms. `cite git:` requires the `gh` CLI.
-- **The README Status section is stale** ("waiting on seed files") — the seeds
-  arrived and spawned repos (exoj, quilt-fiction, quilt-raw, quilt-arch, …);
-  trust `seeds/` and the journal over that section.
 - **Embassy logs discuss keys and spend.** They record *incidents* (e.g. the
   wave-45 `.env` clobber) and per-call usage receipts; no key material lives
   in the tree — `.qmr1-secret` and `.env*` are gitignored (verified with
